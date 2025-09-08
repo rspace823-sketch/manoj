@@ -1,0 +1,216 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4eeee;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation Styles */
+nav {
+    background: #020202;
+    color: #fff;
+    padding: 1em 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2em;
+    transition: right 0.3s ease;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+/* Hamburger styles */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    width: 28px;
+    height: 24px;
+    justify-content: space-between;
+}
+
+.hamburger span {
+    display: block;
+    height: 4px;
+    background: #fff;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* Hero Section */
+.hero {
+    background: #e0f7fa;
+    padding: 4em 2em;
+    text-align: center;
+}
+
+.hero h1 {
+    margin-bottom: 0.5em;
+    font-size: 2.5em;
+}
+
+.hero p {
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Section Styles */
+.section {
+    padding: 3em 2em;
+    max-width: 900px;
+    margin: auto;
+}
+
+.section h2 {
+    margin-bottom: 1em;
+    color: #00bcd4;
+}
+
+/* About Section with Photo */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    flex-wrap: wrap;
+}
+
+.about-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.about-content p {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* Projects */
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5em;
+}
+
+.project-card {
+    background: #fff;
+    padding: 1em;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0001;
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 0.7em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+button {
+    padding: 0.7em;
+    background: #00bcd4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #0097a7;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    nav {
+        padding: 1em;
+    }
+    nav ul {
+        position: fixed;
+        top: 0;
+        right: -100vw;
+        height: 100vh;
+        width: 200px;
+        background: #222;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 4em 1.5em 1.5em 1.5em;
+        gap: 2em;
+        z-index: 1000;
+        box-shadow: -2px 0 8px #0002;
+    }
+    nav ul.active {
+        right: 0;
+    }
+    .hamburger {
+        display: flex;
+    }
+    .about-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5em;
+    }
+    .about-photo {
+        margin-bottom: 1em;
+    }
+}
+
+/* Hamburger animation when active */
+nav ul.active ~ .hamburger span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+nav ul.active ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+nav ul.active ~ .hamburger span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}

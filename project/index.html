@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <h1>Hi, I'm Your Manoj kumar </h1>
+        <p>I'm a passionate web developer creating modern and responsive web applications.</p>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <img src="your-photo.jpg" alt="Your Photo" class="about-photo">
+            <p>
+                I am a web developer with experience in HTML, CSS, JavaScript, and modern frameworks. I love building
+                interactive and user-friendly websites and applications. My goal is to deliver high-quality solutions that
+                solve real-world problems.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <h2>Projects</h2>
+        <div class="projects-list">
+            <div class="project-card">
+                <h3>Project One</h3>
+                <p>A brief description of your first project.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Two</h3>
+                <p>A brief description of your second project.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Three</h3>
+                <p>A brief description of your third project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me Section -->
+    <section class="section" id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
